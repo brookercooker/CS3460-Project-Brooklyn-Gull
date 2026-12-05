@@ -1,3 +1,0 @@
-/home/brooklyn/CS3460-Project-Brooklyn-Gull/build/CMakeFiles/system_observability_monitor.dir
-/home/brooklyn/CS3460-Project-Brooklyn-Gull/build/CMakeFiles/edit_cache.dir
-/home/brooklyn/CS3460-Project-Brooklyn-Gull/build/CMakeFiles/rebuild_cache.dir
